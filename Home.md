@@ -23,5 +23,3 @@ Stories Kingdon(暫稱SK)基本上是我為了中文直式排版的文韻，與�
 
 ### 朝霧
 ...
-
-future plan
